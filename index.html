@@ -1,112 +1,904 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="ANGAAZA International Montessori Learning Centre in Kigali, Rwanda." />
-    <title>ANGAAZA | Where Every Child Shines</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <header class="site-header">
-      <a class="brand" href="#top" aria-label="ANGAAZA home">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="ANGAAZA International Montessori Learning Centre — inclusive Montessori education in Kigali, Rwanda. Ages 15 months to 15 years." />
+  <title>ANGAAZA | Where Every Child Shines</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ══════════════════════════════════════
+     NAVIGATION
+══════════════════════════════════════ -->
+<header class="site-header" id="top">
+  <a class="brand" href="#top" aria-label="ANGAAZA home">
+    <span class="brand-mark">A</span>
+    <span><strong>ANGAAZA</strong><small>International Montessori</small></span>
+  </a>
+  <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation">&#9776; Menu</button>
+  <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+    <a href="#top" class="nav-link active">Home</a>
+    <div class="nav-dropdown">
+      <button class="nav-link nav-dropdown-toggle" aria-expanded="false" aria-haspopup="true">About Us <span class="nav-arrow">&#8964;</span></button>
+      <ul class="nav-dropdown-menu" role="menu">
+        <li><a href="#about" role="menuitem">Who We Are</a></li>
+        <li><a href="#mission" role="menuitem">Mission &amp; Vision</a></li>
+        <li><a href="#story" role="menuitem">Our Story</a></li>
+        <li><a href="#values" role="menuitem">Our Values</a></li>
+        <li><a href="#numbers" role="menuitem">School in Numbers</a></li>
+      </ul>
+    </div>
+    <div class="nav-dropdown">
+      <button class="nav-link nav-dropdown-toggle" aria-expanded="false" aria-haspopup="true">Academics <span class="nav-arrow">&#8964;</span></button>
+      <ul class="nav-dropdown-menu" role="menu">
+        <li><a href="#academics" role="menuitem">Our Programmes</a></li>
+        <li><a href="#school-day" role="menuitem">A Day at Our School</a></li>
+        <li><a href="#why-us" role="menuitem">Why Choose Us</a></li>
+      </ul>
+    </div>
+    <a href="#inclusive" class="nav-link">Inclusive Education</a>
+    <div class="nav-dropdown">
+      <button class="nav-link nav-dropdown-toggle" aria-expanded="false" aria-haspopup="true">School Life <span class="nav-arrow">&#8964;</span></button>
+      <ul class="nav-dropdown-menu" role="menu">
+        <li><a href="#parents" role="menuitem">Parent Engagement</a></li>
+        <li><a href="#future" role="menuitem">Our Future</a></li>
+      </ul>
+    </div>
+    <a href="#admissions" class="nav-link">Admissions</a>
+    <a href="#contact-section" class="nav-link nav-cta">Contact Us <span>&#8599;</span></a>
+  </nav>
+</header>
+
+<main>
+
+<!-- ══════════════════════════════════════
+     SHOWCASE — SLIDESHOW + SIDEBAR
+══════════════════════════════════════ -->
+<section class="showcase" aria-label="School showcase">
+
+  <div class="slideshow" id="slideshow" aria-roledescription="carousel" aria-label="School photo slideshow">
+    <div class="slides-track" id="slidesTrack">
+
+      <div class="slide" role="group" aria-roledescription="slide" aria-label="Slide 1 of 6">
+        <img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=1400&q=85" alt="School building exterior with a welcoming entrance" loading="eager" />
+        <div class="slide-overlay">
+          <p class="slide-eyebrow">Welcome to ANGAAZA</p>
+          <h2 class="slide-heading">A place where every child <em>belongs.</em></h2>
+          <p class="slide-desc">Kigali, Rwanda · Inclusive Montessori education</p>
+        </div>
+      </div>
+
+      <div class="slide" role="group" aria-roledescription="slide" aria-label="Slide 2 of 6">
+        <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1400&q=85" alt="Montessori classroom with children engaged in hands-on learning" loading="lazy" />
+        <div class="slide-overlay">
+          <p class="slide-eyebrow">Montessori Education</p>
+          <h2 class="slide-heading">Learning through <em>exploration</em> and discovery.</h2>
+          <p class="slide-desc">Prepared environments that inspire curiosity and independence.</p>
+        </div>
+      </div>
+
+      <div class="slide" role="group" aria-roledescription="slide" aria-label="Slide 3 of 6">
+        <img src="https://images.unsplash.com/photo-1560785496-3c9d27877182?auto=format&fit=crop&w=1400&q=85" alt="Children collaborating around a table during a learning activity" loading="lazy" />
+        <div class="slide-overlay">
+          <p class="slide-eyebrow">Inclusive Learning</p>
+          <h2 class="slide-heading">Every ability <em>celebrated,</em> every learner supported.</h2>
+          <p class="slide-desc">Recognising and nurturing different strengths and learning needs.</p>
+        </div>
+      </div>
+
+      <div class="slide" role="group" aria-roledescription="slide" aria-label="Slide 4 of 6">
+        <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?auto=format&fit=crop&w=1400&q=85" alt="Teacher sitting with a young student, guiding their learning" loading="lazy" />
+        <div class="slide-overlay">
+          <p class="slide-eyebrow">Individualised Support</p>
+          <h2 class="slide-heading">Guiding each child at <em>their own pace.</em></h2>
+          <p class="slide-desc">Dedicated educators who truly know and nurture every learner.</p>
+        </div>
+      </div>
+
+      <div class="slide" role="group" aria-roledescription="slide" aria-label="Slide 5 of 6">
+        <img src="https://images.unsplash.com/photo-1472162072942-cd5147eb3902?auto=format&fit=crop&w=1400&q=85" alt="Children playing and learning outdoors in a natural environment" loading="lazy" />
+        <div class="slide-overlay">
+          <p class="slide-eyebrow">Outdoor Learning</p>
+          <h2 class="slide-heading">Room to explore. <em>Space to become.</em></h2>
+          <p class="slide-desc">Nature-rich environments that support holistic development.</p>
+        </div>
+      </div>
+
+      <div class="slide" role="group" aria-roledescription="slide" aria-label="Slide 6 of 6">
+        <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1400&q=85" alt="Children engaged in creative and practical learning activities" loading="lazy" />
+        <div class="slide-overlay">
+          <p class="slide-eyebrow">Creative Learning</p>
+          <h2 class="slide-heading">Curious minds. <em>Kind hearts.</em></h2>
+          <p class="slide-desc">Art, music, practical life and creative expression woven into every day.</p>
+        </div>
+      </div>
+
+    </div>
+    <button class="slide-arrow slide-prev" aria-label="Previous slide">&#8592;</button>
+    <button class="slide-arrow slide-next" aria-label="Next slide">&#8594;</button>
+    <div class="slide-footer">
+      <div class="slide-dots" id="slideDots" role="tablist" aria-label="Slide navigation"></div>
+      <button class="slide-playpause" id="slidePlayPause" aria-label="Pause slideshow" aria-pressed="false">
+        <span class="icon-pause" aria-hidden="true">&#9646;&#9646;</span>
+        <span class="icon-play" aria-hidden="true">&#9654;</span>
+      </button>
+    </div>
+  </div>
+
+  <aside class="showcase-sidebar" aria-label="School information">
+    <div class="sidebar-welcome">
+      <p class="eyebrow"><span></span> Welcome</p>
+      <h2 class="sidebar-heading">Where every child <em>shines</em> and flourishes.</h2>
+      <!-- MOTTO — confirmed from school proposal -->
+      <p class="sidebar-motto">&#10022; Elevate. Ignite. Excel.</p>
+      <p class="sidebar-intro">ANGAAZA International Montessori Learning Centre is a nurturing, inclusive community in Rugando, Kigali, Rwanda — where every child is valued and every learning journey matters.</p>
+    </div>
+    <ul class="sidebar-facts" aria-label="Key school information">
+      <li><span class="fact-icon">&#128205;</span><span><strong>Location</strong><br />Rugando, Kigali, Rwanda</span></li>
+      <!-- NOTE: Age range below uses existing site value (15 months–15 years).
+           School proposal states 18 months–6 years. Confirm before updating. -->
+      <li><span class="fact-icon">&#127891;</span><span><strong>Ages</strong><br />15 months – 15 years</span></li>
+      <li><span class="fact-icon">&#9675;</span><span><strong>Approach</strong><br />Montessori &amp; inclusive education</span></li>
+      <li><span class="fact-icon">&#128197;</span><span><strong>Established</strong><br />2025</span></li>
+    </ul>
+    <div class="sidebar-actions">
+      <a class="button button-primary" href="#admissions">Enquire about admissions <span>&#8599;</span></a>
+      <a class="button button-outline" href="#contact-section">Book a school visit <span>&#8594;</span></a>
+      <a class="button button-outline" href="tel:+250796519168">Call us <span>&#8599;</span></a>
+    </div>
+    <div class="sidebar-notice" aria-label="School notices">
+      <p class="notice-label">Notices &amp; Events</p>
+      <p class="notice-placeholder">School announcements, upcoming events and important notices will appear here when available.</p>
+    </div>
+  </aside>
+
+</section>
+
+<!-- ══════════════════════════════════════
+     HERO STATEMENT
+══════════════════════════════════════ -->
+<section class="hero-statement section-shell">
+  <div class="hero-statement-copy">
+    <p class="eyebrow"><span></span> Rugando, Kigali, Rwanda · Ages 15 months–15 years</p>
+    <h1>Where every child <em>shines</em> and flourishes.</h1>
+    <p class="lead">Welcome to ANGAAZA International Montessori Learning Centre, where every child is valued, every ability is celebrated and every learning journey matters.</p>
+    <div class="button-row">
+      <a class="button button-primary" href="#about">Discover ANGAAZA <span>&#8599;</span></a>
+      <a class="text-link" href="#academics">Explore our programmes <span>&#8594;</span></a>
+    </div>
+    <div class="hero-note">
+      <div class="avatar-stack" aria-hidden="true"><span>&#9728;</span><span>&#10022;</span><span>&#9679;</span></div>
+      <p><strong>A place to belong.</strong><br />Nurturing independence, confidence and a lifelong love of learning.</p>
+    </div>
+  </div>
+  <div class="hero-statement-visual">
+    <div class="hero-statement-frame">
+      <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=1100&q=85" alt="Child smiling outdoors in warm natural light" />
+    </div>
+    <div class="sun-badge"><span>&#10003;</span><strong>Every ability<br />is celebrated</strong></div>
+    <div class="visual-caption">Curious minds.<br /><strong>Kind hearts.</strong></div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     ABOUT THE SCHOOL
+══════════════════════════════════════ -->
+<section id="about" class="about section-shell">
+  <div class="section-intro reveal">
+    <p class="eyebrow"><span></span> Who we are</p>
+    <h2>Education that celebrates <em>every child.</em></h2>
+  </div>
+  <div class="about-copy reveal">
+    <p class="large-copy">ANGAAZA is a Montessori-based early childhood learning institution committed to nurturing independent, confident and lifelong learners through a carefully prepared environment and individualised instruction.</p>
+    <p>Founded in 2025, the school provides an inclusive learning environment where children with different developmental abilities can learn together, discover their strengths and develop at their own pace.</p>
+    <p>We are committed to the intellectual, social, emotional and physical development of every child in our care.</p>
+    <a class="text-link" href="#story">Read our story <span>&#8594;</span></a>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     MISSION, VISION & MOTTO
+══════════════════════════════════════ -->
+<section id="mission" class="mvv">
+  <div class="section-shell">
+    <div class="mvv-grid">
+
+      <div class="mvv-card reveal">
+        <div class="mvv-icon" aria-hidden="true">&#9675;</div>
+        <p class="eyebrow"><span></span> Our Mission</p>
+        <h3>Empowering learners to reach their <em>full potential.</em></h3>
+        <p>Our mission is to empower individuals through transformative learning experiences that cultivate intellectual growth and spark a passion for achieving their full potential.</p>
+      </div>
+
+      <div class="mvv-card mvv-card--dark reveal">
+        <div class="mvv-icon" aria-hidden="true">&#10022;</div>
+        <p class="eyebrow eyebrow-light"><span></span> Our Vision</p>
+        <h3>A future where every mind is <em>empowered.</em></h3>
+        <p>A future where every mind is empowered to reach its highest capacity, driving innovation, progress and positive impact in the world.</p>
+      </div>
+
+      <div class="mvv-card mvv-card--gold reveal">
+        <div class="mvv-icon" aria-hidden="true">&#9733;</div>
+        <p class="eyebrow eyebrow-ink"><span></span> Our Motto</p>
+        <div class="motto-display">
+          <span>Elevate.</span>
+          <span>Ignite.</span>
+          <span>Excel.</span>
+        </div>
+        <p>Three words that define our commitment to every child who walks through our doors.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     SCHOOL IN NUMBERS
+     NOTE: Enrolment (35) and classrooms (3) are from the school proposal.
+     Confirm these figures before publication.
+══════════════════════════════════════ -->
+<section id="numbers" class="numbers">
+  <div class="section-shell">
+    <div class="numbers-heading reveal">
+      <p class="eyebrow eyebrow-light"><span></span> School in numbers</p>
+      <h2>Small by design. <em>Big in impact.</em></h2>
+    </div>
+    <div class="numbers-grid">
+      <div class="number-card reveal">
+        <span class="number-value" data-target="35">0</span>
+        <span class="number-suffix"></span>
+        <p class="number-label">Enrolled children</p>
+        <p class="number-note">Pending confirmation</p>
+      </div>
+      <div class="number-card reveal">
+        <span class="number-value" data-target="3">0</span>
+        <span class="number-suffix"></span>
+        <p class="number-label">Operational classrooms</p>
+        <p class="number-note">Pending confirmation</p>
+      </div>
+      <div class="number-card reveal">
+        <span class="number-value" data-target="15">0</span>
+        <span class="number-suffix"></span>
+        <p class="number-label">Maximum students per class</p>
+      </div>
+      <div class="number-card reveal">
+        <span class="number-value" data-target="3">0</span>
+        <span class="number-suffix">hrs</span>
+        <p class="number-label">Daily Montessori work period</p>
+      </div>
+      <div class="number-card reveal">
+        <span class="number-value" data-target="2025">0</span>
+        <span class="number-suffix"></span>
+        <p class="number-label">Year established</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     EDUCATIONAL COMMITMENT
+══════════════════════════════════════ -->
+<section id="commitment" class="commitment">
+  <div class="section-shell">
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow eyebrow-light"><span></span> Our educational commitment</p>
+        <h2>Room to explore.<br /><em>Space to become.</em></h2>
+      </div>
+      <p>We combine Montessori principles with inclusive education so every learner feels welcomed, supported and empowered to succeed.</p>
+    </div>
+    <div class="commitment-grid">
+      <article class="reveal"><span class="icon">&#9675;</span><h3>Montessori education</h3><p>Learning through exploration, discovery and hands-on experiences.</p></article>
+      <article class="reveal"><span class="icon">&#9682;</span><h3>Inclusive learning</h3><p>Recognising and supporting different abilities and learning needs.</p></article>
+      <article class="reveal"><span class="icon">&#10022;</span><h3>Holistic development</h3><p>Nurturing intellectual, social, emotional and physical growth.</p></article>
+      <article class="reveal"><span class="icon">&#9825;</span><h3>Individualised support</h3><p>Helping every child progress according to their unique needs.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     ACADEMIC PROGRAMMES
+══════════════════════════════════════ -->
+<section id="academics" class="academics section-shell">
+  <div class="academics-heading reveal">
+    <p class="eyebrow"><span></span> Academic programmes</p>
+    <h2>Four areas of <em>Montessori learning.</em></h2>
+    <p class="lead">Our curriculum is built around four interconnected learning areas, each designed to develop the whole child through hands-on, self-directed exploration.</p>
+  </div>
+  <div class="academics-grid">
+
+    <div class="academic-card reveal" data-expanded="false">
+      <div class="academic-card-header">
+        <span class="academic-icon" aria-hidden="true">&#9749;</span>
+        <div>
+          <p class="academic-num">01</p>
+          <h3>Practical Life</h3>
+        </div>
+        <button class="academic-toggle" aria-expanded="false" aria-label="Expand Practical Life">&#43;</button>
+      </div>
+      <p class="academic-summary">Activities that encourage independence, concentration, coordination and everyday life skills.</p>
+      <div class="academic-detail" hidden>
+        <p>Practical Life activities form the foundation of the Montessori classroom. Children learn to care for themselves, their environment and others — developing fine motor skills, concentration and a sense of order that underpins all future learning.</p>
+        <ul>
+          <li>Self-care and personal hygiene routines</li>
+          <li>Care of the classroom environment</li>
+          <li>Food preparation and table setting</li>
+          <li>Pouring, sorting and transferring activities</li>
+          <li>Grace and courtesy in social interactions</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="academic-card reveal" data-expanded="false">
+      <div class="academic-card-header">
+        <span class="academic-icon" aria-hidden="true">&#128065;</span>
+        <div>
+          <p class="academic-num">02</p>
+          <h3>Sensorial Learning</h3>
+        </div>
+        <button class="academic-toggle" aria-expanded="false" aria-label="Expand Sensorial Learning">&#43;</button>
+      </div>
+      <p class="academic-summary">Learning experiences that encourage children to explore and understand their environment through their senses.</p>
+      <div class="academic-detail" hidden>
+        <p>Sensorial materials help children refine their senses and develop the ability to observe, compare and classify the world around them. This lays the groundwork for abstract thinking in mathematics, language and science.</p>
+        <ul>
+          <li>Visual discrimination of size, shape and colour</li>
+          <li>Tactile exploration of textures and temperatures</li>
+          <li>Auditory discrimination activities</li>
+          <li>Olfactory and gustatory experiences</li>
+          <li>Stereognostic activities for spatial awareness</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="academic-card reveal" data-expanded="false">
+      <div class="academic-card-header">
+        <span class="academic-icon" aria-hidden="true">&#128218;</span>
+        <div>
+          <p class="academic-num">03</p>
+          <h3>Language Development</h3>
+        </div>
+        <button class="academic-toggle" aria-expanded="false" aria-label="Expand Language Development">&#43;</button>
+      </div>
+      <p class="academic-summary">Activities that support communication, vocabulary and early literacy.</p>
+      <div class="academic-detail" hidden>
+        <p>Language development in the Montessori classroom is a rich, multi-sensory experience. Children build vocabulary through conversation, storytelling and exploration, progressing naturally towards reading and writing at their own pace.</p>
+        <ul>
+          <li>Spoken language and vocabulary enrichment</li>
+          <li>Phonemic awareness and letter sounds</li>
+          <li>Sandpaper letters and moveable alphabet</li>
+          <li>Storytelling, poetry and picture books</li>
+          <li>Early writing and mark-making activities</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="academic-card reveal" data-expanded="false">
+      <div class="academic-card-header">
+        <span class="academic-icon" aria-hidden="true">&#10010;</span>
+        <div>
+          <p class="academic-num">04</p>
+          <h3>Mathematics</h3>
+        </div>
+        <button class="academic-toggle" aria-expanded="false" aria-label="Expand Mathematics">&#43;</button>
+      </div>
+      <p class="academic-summary">Hands-on learning experiences that introduce children to numbers, quantities and mathematical concepts.</p>
+      <div class="academic-detail" hidden>
+        <p>Montessori mathematics begins with concrete, physical materials that allow children to see, touch and manipulate quantities before moving to abstract symbols. This builds deep mathematical understanding from an early age.</p>
+        <ul>
+          <li>Number rods and sandpaper numerals</li>
+          <li>Counting and one-to-one correspondence</li>
+          <li>Introduction to the decimal system</li>
+          <li>Bead chains and skip counting</li>
+          <li>Early operations through hands-on materials</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     INCLUSIVE EDUCATION
+══════════════════════════════════════ -->
+<section id="inclusive" class="inclusive">
+  <div class="section-shell">
+    <div class="inclusive-heading reveal">
+      <p class="eyebrow eyebrow-light"><span></span> Inclusive education</p>
+      <h2>Every child belongs.<br /><em>Every ability matters.</em></h2>
+      <p class="inclusive-lead">We believe that children with and without special needs learn best together — in a supportive, prepared environment that honours every child's unique developmental journey.</p>
+    </div>
+    <div class="inclusive-grid">
+
+      <div class="inclusive-col">
+        <h3 class="inclusive-col-title">Our current approach</h3>
+        <ul class="inclusive-list">
+          <li><span class="check-icon" aria-hidden="true">&#10003;</span><div><strong>Individualised learning plans</strong><p>Each child's programme is tailored to their developmental stage and learning needs.</p></div></li>
+          <li><span class="check-icon" aria-hidden="true">&#10003;</span><div><strong>Learning at each child's pace</strong><p>Children are never rushed. Progress is celebrated at every stage.</p></div></li>
+          <li><span class="check-icon" aria-hidden="true">&#10003;</span><div><strong>Inclusive Montessori classrooms</strong><p>Mixed-ability classrooms where children learn from and with each other.</p></div></li>
+          <li><span class="check-icon" aria-hidden="true">&#10003;</span><div><strong>Emotional and social development</strong><p>Dedicated focus on building confidence, empathy and positive relationships.</p></div></li>
+          <li><span class="check-icon" aria-hidden="true">&#10003;</span><div><strong>Parent engagement and guidance</strong><p>Families are active partners in their child's learning and development.</p></div></li>
+        </ul>
+      </div>
+
+      <div class="inclusive-col">
+        <h3 class="inclusive-col-title">Planned development priorities</h3>
+        <p class="inclusive-disclaimer">The following represent the school's development priorities. Services marked as planned are not yet fully operational. Contact the school for current availability.</p>
+        <ul class="inclusive-list inclusive-list--planned">
+          <li><span class="plan-icon" aria-hidden="true">&#9675;</span><div><strong>Special needs support</strong><p>Developing structured support for children with a range of developmental needs.</p></div></li>
+          <li><span class="plan-icon" aria-hidden="true">&#9675;</span><div><strong>Early identification of developmental concerns</strong><p>Building capacity to identify and respond to developmental needs early.</p></div></li>
+          <li><span class="plan-icon" aria-hidden="true">&#9675;</span><div><strong>Referral to qualified professionals</strong><p>Establishing pathways to connect families with appropriate external specialists when needed.</p></div></li>
+        </ul>
+        <a class="button button-outline-dark" href="#contact-section">Enquire about inclusive support <span>&#8594;</span></a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     A DAY AT OUR SCHOOL
+══════════════════════════════════════ -->
+<section id="school-day" class="school-day section-shell">
+  <div class="school-day-heading reveal">
+    <p class="eyebrow"><span></span> School life</p>
+    <h2>A day at <em>our school.</em></h2>
+    <p class="lead">Our daily Montessori work period is structured to maximise concentration, independence and individual attention — giving every child meaningful time with each learning area.</p>
+  </div>
+
+  <div class="day-stats reveal">
+    <div class="day-stat"><span class="day-stat-value">180</span><span class="day-stat-unit">min</span><p>Total work period</p></div>
+    <div class="day-stat"><span class="day-stat-value">25</span><span class="day-stat-unit">min</span><p>Per activity rotation</p></div>
+    <div class="day-stat"><span class="day-stat-value">7</span><span class="day-stat-unit"></span><p>Activity rotations</p></div>
+    <div class="day-stat"><span class="day-stat-value">15</span><span class="day-stat-unit">max</span><p>Children per classroom</p></div>
+  </div>
+
+  <div class="timeline reveal">
+    <div class="timeline-item">
+      <div class="timeline-marker">1</div>
+      <div class="timeline-content">
+        <h4>Settling &amp; Morning Circle</h4>
+        <p class="timeline-time">~5 minutes</p>
+        <p>Children arrive, settle into the prepared environment and gather for a brief morning circle to set intentions for the day.</p>
+      </div>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-marker">2</div>
+      <div class="timeline-content">
+        <h4>Practical Life</h4>
+        <p class="timeline-time">25 minutes</p>
+        <p>Children engage with practical life activities, developing independence, coordination and concentration.</p>
+      </div>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-marker">3</div>
+      <div class="timeline-content">
+        <h4>Sensorial Exploration</h4>
+        <p class="timeline-time">25 minutes</p>
+        <p>Hands-on sensorial materials help children refine their senses and build the foundations for abstract thinking.</p>
+      </div>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-marker">4</div>
+      <div class="timeline-content">
+        <h4>Language Development</h4>
+        <p class="timeline-time">25 minutes</p>
+        <p>Vocabulary, phonics, storytelling and early literacy activities support communication and language growth.</p>
+      </div>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-marker">5</div>
+      <div class="timeline-content">
+        <h4>Mathematics</h4>
+        <p class="timeline-time">25 minutes</p>
+        <p>Concrete Montessori materials introduce numbers, quantities and early mathematical concepts through exploration.</p>
+      </div>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-marker">6</div>
+      <div class="timeline-content">
+        <h4>Creative &amp; Outdoor Learning</h4>
+        <p class="timeline-time">50 minutes</p>
+        <p>Two rotations of creative expression, outdoor exploration and physical activity support holistic development.</p>
+      </div>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-marker">7</div>
+      <div class="timeline-content">
+        <h4>Individual Work Time</h4>
+        <p class="timeline-time">25 minutes</p>
+        <p>Children choose their own work, reinforcing self-direction, focus and the joy of independent learning.</p>
+      </div>
+    </div>
+  </div>
+
+  <p class="school-day-note">&#9432; School opening hours, meal schedules and departure times will be confirmed and published separately. Contact the school for current timetable information.</p>
+</section>
+
+<!-- ══════════════════════════════════════
+     WHY CHOOSE US
+══════════════════════════════════════ -->
+<section id="why-us" class="why-us section-shell">
+  <div class="why-us-heading reveal">
+    <p class="eyebrow"><span></span> Why choose us</p>
+    <h2>A school built around <em>your child.</em></h2>
+  </div>
+  <div class="why-grid">
+    <div class="why-card reveal"><span class="why-icon" aria-hidden="true">&#9675;</span><h4>Montessori-based education</h4><p>A proven, child-centred approach that fosters independence, curiosity and a lifelong love of learning.</p></div>
+    <div class="why-card reveal"><span class="why-icon" aria-hidden="true">&#9825;</span><h4>Inclusive environment</h4><p>Every child is welcomed, valued and supported regardless of their developmental background or ability.</p></div>
+    <div class="why-card reveal"><span class="why-icon" aria-hidden="true">&#10022;</span><h4>Qualified teaching staff</h4><p>Dedicated educators committed to understanding and nurturing each child's unique potential.</p></div>
+    <div class="why-card reveal"><span class="why-icon" aria-hidden="true">&#9682;</span><h4>Small classroom sizes</h4><p>A maximum of 15 children per classroom ensures every child receives meaningful individual attention.</p></div>
+    <div class="why-card reveal"><span class="why-icon" aria-hidden="true">&#9733;</span><h4>Individualised instruction</h4><p>Learning plans tailored to each child's developmental stage, pace and strengths.</p></div>
+    <div class="why-card reveal"><span class="why-icon" aria-hidden="true">&#9749;</span><h4>Hands-on learning</h4><p>Concrete, tactile materials that make abstract concepts tangible and meaningful for young learners.</p></div>
+    <div class="why-card reveal"><span class="why-icon" aria-hidden="true">&#9728;</span><h4>Holistic development</h4><p>Equal attention to intellectual, social, emotional and physical growth at every stage.</p></div>
+    <div class="why-card reveal"><span class="why-icon" aria-hidden="true">&#8734;</span><h4>Lifelong learning</h4><p>Building the habits, attitudes and skills that children carry with them throughout their lives.</p></div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     OUR STORY
+══════════════════════════════════════ -->
+<section id="story" class="story section-shell">
+  <div class="story-image reveal">
+    <img src="https://images.unsplash.com/photo-1560785496-3c9d27877182?auto=format&fit=crop&w=900&q=85" alt="Children learning together around a table" />
+  </div>
+  <div class="story-copy reveal">
+    <p class="eyebrow"><span></span> Our story</p>
+    <h2>A vision born from a belief in <em>every child.</em></h2>
+    <p>ANGAAZA was founded on a simple but powerful belief: every child deserves the opportunity to learn, grow and flourish. Our journey is inspired by the desire to create an environment where individuality is respected, differences are embraced and learning is accessible to all.</p>
+    <p>We aspire to raise a generation of confident, compassionate, creative and responsible individuals who positively transform their communities and the world.</p>
+    <div class="signature">With warmth,<br /><strong>The ANGAAZA family</strong></div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     OUR VALUES
+══════════════════════════════════════ -->
+<section id="values" class="values section-shell">
+  <div class="values-heading reveal">
+    <p class="eyebrow"><span></span> What guides us</p>
+    <h2>Our values are<br /><em>lived every day.</em></h2>
+  </div>
+  <div class="values-list">
+    <div class="reveal"><b>01</b><h3>Respect</h3><p>We honour every child's individuality, dignity and potential.</p></div>
+    <div class="reveal"><b>02</b><h3>Inclusion</h3><p>We embrace diversity and ensure every child feels valued.</p></div>
+    <div class="reveal"><b>03</b><h3>Independence</h3><p>We empower children to explore, choose and take responsibility.</p></div>
+    <div class="reveal"><b>04</b><h3>Compassion</h3><p>We nurture kindness, empathy, patience and understanding.</p></div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     PARENT ENGAGEMENT
+══════════════════════════════════════ -->
+<section id="parents" class="parents section-shell">
+  <div class="parents-heading reveal">
+    <p class="eyebrow"><span></span> Families &amp; community</p>
+    <h2>Growing together <em>with families.</em></h2>
+  </div>
+  <div class="parents-body">
+    <div class="parents-copy reveal">
+      <p class="large-copy">We believe that the partnership between families and educators is essential to every child's success.</p>
+      <p>Parents are not simply observers of their child's education — they are active participants. We are committed to keeping families informed, involved and supported throughout their child's developmental journey.</p>
+      <p>Our planned priorities for parent engagement include practical guidance on supporting Montessori learning at home, regular communication about each child's progress, and opportunities for families to engage with the school community.</p>
+      <p class="parents-note">&#9432; Specific parent programmes, workshop schedules and communication policies will be confirmed and shared with enrolled families. Contact the school for further information.</p>
+      <a class="button button-primary" href="#contact-section">Contact us for more information <span>&#8594;</span></a>
+    </div>
+    <div class="parents-pillars reveal">
+      <div class="pillar"><span class="pillar-icon" aria-hidden="true">&#9675;</span><h4>Practical guidance</h4><p>Supporting families to extend Montessori principles into the home environment.</p></div>
+      <div class="pillar"><span class="pillar-icon" aria-hidden="true">&#10022;</span><h4>Regular communication</h4><p>Keeping parents informed about their child's progress, milestones and wellbeing.</p></div>
+      <div class="pillar"><span class="pillar-icon" aria-hidden="true">&#9825;</span><h4>Community involvement</h4><p>Building a warm, connected school community where every family feels welcome.</p></div>
+      <div class="pillar"><span class="pillar-icon" aria-hidden="true">&#9733;</span><h4>Developmental support</h4><p>Guiding parents through their child's developmental journey with care and expertise.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     OUR FUTURE
+══════════════════════════════════════ -->
+<section id="future" class="future">
+  <div class="section-shell">
+    <div class="future-heading reveal">
+      <p class="eyebrow eyebrow-light"><span></span> Looking ahead</p>
+      <h2>Building a <em>brighter future.</em></h2>
+      <p>These are our planned development priorities as we grow. They represent our commitment to continuously improving the learning environment for every child in our care.</p>
+    </div>
+    <div class="future-grid">
+      <div class="future-item reveal"><span class="future-num">01</span><h4>Expanding classroom space</h4><p>Growing our physical environment to welcome more children while maintaining our small class sizes.</p></div>
+      <div class="future-item reveal"><span class="future-num">02</span><h4>Montessori learning materials</h4><p>Continuously acquiring high-quality Montessori materials to enrich every learning area.</p></div>
+      <div class="future-item reveal"><span class="future-num">03</span><h4>Outdoor learning environments</h4><p>Improving playground and outdoor spaces to support physical development and nature-based learning.</p></div>
+      <div class="future-item reveal"><span class="future-num">04</span><h4>Teacher professional development</h4><p>Investing in ongoing training and development for our teaching team.</p></div>
+      <div class="future-item reveal"><span class="future-num">05</span><h4>Classroom equipment &amp; technology</h4><p>Improving resources and tools that support effective teaching and learning.</p></div>
+      <div class="future-item reveal"><span class="future-num">06</span><h4>Maintaining small class sizes</h4><p>Preserving our commitment to individual attention as enrolment grows.</p></div>
+      <div class="future-item reveal"><span class="future-num">07</span><h4>Expanding inclusive access</h4><p>Increasing access to inclusive Montessori education for more children in our community.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     FAQ
+══════════════════════════════════════ -->
+<section id="faq" class="faq section-shell">
+  <div class="faq-heading reveal">
+    <p class="eyebrow"><span></span> Frequently asked questions</p>
+    <h2>Questions from <em>parents like you.</em></h2>
+  </div>
+  <div class="faq-list" id="faqList">
+
+    <div class="faq-item reveal">
+      <button class="faq-question" aria-expanded="false">What is Montessori education?<span class="faq-icon" aria-hidden="true">&#43;</span></button>
+      <div class="faq-answer" hidden><p>Montessori education is a child-centred approach developed by Dr Maria Montessori. It emphasises self-directed learning, hands-on exploration and collaborative play in a carefully prepared environment. Children are free to choose their work, learn at their own pace and develop independence, concentration and a genuine love of learning.</p></div>
+    </div>
+
+    <div class="faq-item reveal">
+      <button class="faq-question" aria-expanded="false">What age groups does the school accept?<span class="faq-icon" aria-hidden="true">&#43;</span></button>
+      <div class="faq-answer" hidden><p>We currently welcome children from 15 months to 15 years of age. Please contact the school to confirm current availability for your child's age group, as our programme is developing.</p></div>
+    </div>
+
+    <div class="faq-item reveal">
+      <button class="faq-question" aria-expanded="false">Does the school welcome children with special needs?<span class="faq-icon" aria-hidden="true">&#43;</span></button>
+      <div class="faq-answer" hidden><p>Yes. We are committed to inclusive education and welcome children with a range of developmental abilities. Our classrooms are designed to support children with different learning needs. We are also developing our capacity to provide more specialised support. Please contact us to discuss your child's specific needs so we can advise on how we can best support them.</p></div>
+    </div>
+
+    <div class="faq-item reveal">
+      <button class="faq-question" aria-expanded="false">How many children are in each classroom?<span class="faq-icon" aria-hidden="true">&#43;</span></button>
+      <div class="faq-answer" hidden><p>We maintain a maximum of 15 children per classroom. This small class size is central to our approach — it ensures every child receives meaningful individual attention from their teacher and has the space to learn and explore freely.</p></div>
+    </div>
+
+    <div class="faq-item reveal">
+      <button class="faq-question" aria-expanded="false">What does a typical Montessori learning period look like?<span class="faq-icon" aria-hidden="true">&#43;</span></button>
+      <div class="faq-answer" hidden><p>Our daily Montessori work period is 180 minutes long, structured around seven activity rotations of approximately 25 minutes each. Children move through Practical Life, Sensorial, Language, Mathematics, Creative and Outdoor learning areas, with time for individual self-directed work. This structure supports deep concentration, independence and broad exposure to all learning areas.</p></div>
+    </div>
+
+    <div class="faq-item reveal">
+      <button class="faq-question" aria-expanded="false">How can I enrol my child?<span class="faq-icon" aria-hidden="true">&#43;</span></button>
+      <div class="faq-answer" hidden><p>You can begin the admissions process by completing our online enquiry form on this page, or by contacting us directly by telephone or email. Our admissions team will be happy to guide you through the next steps and answer any questions you may have.</p></div>
+    </div>
+
+    <div class="faq-item reveal">
+      <button class="faq-question" aria-expanded="false">Can I arrange a school visit?<span class="faq-icon" aria-hidden="true">&#43;</span></button>
+      <div class="faq-answer" hidden><p>Absolutely. We warmly encourage prospective families to visit the school. Please contact us to arrange a convenient time. Seeing our classrooms and meeting our team is the best way to understand what makes ANGAAZA special.</p></div>
+    </div>
+
+    <div class="faq-item reveal">
+      <button class="faq-question" aria-expanded="false">Where is the school located?<span class="faq-icon" aria-hidden="true">&#43;</span></button>
+      <div class="faq-answer" hidden><p>We are located in Rugando, Kigali, Rwanda. Our address is KG 22 6 Avenue, Rugando, Kigali. Please contact us for directions or to confirm the exact location before your visit.</p></div>
+    </div>
+
+    <div class="faq-item reveal">
+      <button class="faq-question" aria-expanded="false">How can I contact the school?<span class="faq-icon" aria-hidden="true">&#43;</span></button>
+      <div class="faq-answer" hidden><p>You can reach us by telephone at <a href="tel:+250796519168">+250 796 519 168</a>, by email at <a href="mailto:info@splendourmontessorischool.com">info@splendourmontessorischool.com</a>, or by completing the contact form on this page. We aim to respond to all enquiries promptly.</p></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     ADMISSIONS
+══════════════════════════════════════ -->
+<section id="admissions" class="admissions">
+  <div class="section-shell">
+    <div class="admissions-grid">
+      <div class="admissions-info reveal">
+        <p class="eyebrow eyebrow-light"><span></span> Admissions</p>
+        <h2>Begin your child's <em>journey with us.</em></h2>
+        <p>We would love to welcome your family to ANGAAZA. Complete the enquiry form and our admissions team will be in touch to guide you through the next steps.</p>
+        <ul class="admissions-steps">
+          <li><span class="step-num">1</span><div><strong>Submit an enquiry</strong><p>Complete the form with your details and your child's information.</p></div></li>
+          <li><span class="step-num">2</span><div><strong>Receive admissions information</strong><p>Our team will send you full details about our programmes and availability.</p></div></li>
+          <li><span class="step-num">3</span><div><strong>Book a school visit</strong><p>Come and see our classrooms, meet our team and experience ANGAAZA for yourself.</p></div></li>
+          <li><span class="step-num">4</span><div><strong>Complete enrolment</strong><p>Our admissions team will guide you through the enrolment process step by step.</p></div></li>
+        </ul>
+        <p class="admissions-note">&#9432; Tuition fees, admission requirements and registration deadlines will be provided directly by our admissions team. We do not publish these publicly.</p>
+      </div>
+
+      <div class="admissions-form-wrap reveal">
+        <h3>Admissions enquiry</h3>
+        <p class="form-note">&#9432; This form submits your enquiry to our admissions team. Backend integration is required to process submissions — a developer must connect this form to a server or email service before it goes live.</p>
+        <form id="admissionsForm" class="enquiry-form" novalidate>
+          <div class="form-group">
+            <label for="parentName">Parent / Guardian full name <span class="required" aria-hidden="true">*</span></label>
+            <input type="text" id="parentName" name="parentName" autocomplete="name" required aria-required="true" placeholder="Your full name" />
+            <span class="field-error" id="parentNameError" role="alert"></span>
+          </div>
+          <div class="form-group">
+            <label for="email">Email address <span class="required" aria-hidden="true">*</span></label>
+            <input type="email" id="email" name="email" autocomplete="email" required aria-required="true" placeholder="your@email.com" />
+            <span class="field-error" id="emailError" role="alert"></span>
+          </div>
+          <div class="form-group">
+            <label for="phone">Telephone number <span class="required" aria-hidden="true">*</span></label>
+            <input type="tel" id="phone" name="phone" autocomplete="tel" required aria-required="true" placeholder="+250 000 000 000" />
+            <span class="field-error" id="phoneError" role="alert"></span>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="childAge">Child's age <span class="required" aria-hidden="true">*</span></label>
+              <select id="childAge" name="childAge" required aria-required="true">
+                <option value="">Select age</option>
+                <option value="15-23months">15–23 months</option>
+                <option value="2years">2 years</option>
+                <option value="3years">3 years</option>
+                <option value="4years">4 years</option>
+                <option value="5years">5 years</option>
+                <option value="6years">6 years</option>
+                <option value="7-10years">7–10 years</option>
+                <option value="11-15years">11–15 years</option>
+              </select>
+              <span class="field-error" id="childAgeError" role="alert"></span>
+            </div>
+            <div class="form-group">
+              <label for="enrolDate">Preferred enrolment date</label>
+              <input type="month" id="enrolDate" name="enrolDate" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="message">Additional message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Any questions or additional information you would like to share..."></textarea>
+          </div>
+          <div class="form-group form-group--checkbox">
+            <label class="checkbox-label">
+              <input type="checkbox" id="privacy" name="privacy" required aria-required="true" />
+              <span>I consent to ANGAAZA storing and using my information to respond to this enquiry. <span class="required" aria-hidden="true">*</span></span>
+            </label>
+            <span class="field-error" id="privacyError" role="alert"></span>
+          </div>
+          <button type="submit" class="button button-primary form-submit" id="admissionsSubmit">
+            <span class="btn-text">Send enquiry <span>&#8594;</span></span>
+            <span class="btn-loading" hidden aria-hidden="true">Sending&#8230;</span>
+          </button>
+          <div class="form-status" id="formStatus" role="alert" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     CONTACT
+══════════════════════════════════════ -->
+<section id="contact-section" class="contact-section section-shell">
+  <div class="contact-heading reveal">
+    <p class="eyebrow"><span></span> Get in touch</p>
+    <h2>We would love to <em>hear from you.</em></h2>
+  </div>
+  <div class="contact-grid">
+    <div class="contact-details reveal">
+      <ul class="contact-list">
+        <li>
+          <span class="contact-icon" aria-hidden="true">&#128205;</span>
+          <div>
+            <strong>Address</strong>
+            <!-- NOTE: Address from school proposal — confirm exact location before publishing map -->
+            <p>KG 22 6 Avenue, Rugando,<br />Kigali, Rwanda</p>
+            <a class="text-link" href="https://maps.google.com/?q=Rugando,Kigali,Rwanda" target="_blank" rel="noopener noreferrer">Get directions &#8599;</a>
+          </div>
+        </li>
+        <li>
+          <span class="contact-icon" aria-hidden="true">&#128222;</span>
+          <div>
+            <strong>Telephone</strong>
+            <!-- NOTE: Number from school proposal — confirm WhatsApp availability -->
+            <p><a href="tel:+250796519168">+250 796 519 168</a></p>
+            <a class="text-link whatsapp-link" href="https://wa.me/250796519168" target="_blank" rel="noopener noreferrer">&#128172; WhatsApp us</a>
+          </div>
+        </li>
+        <li>
+          <span class="contact-icon" aria-hidden="true">&#9993;</span>
+          <div>
+            <strong>Email</strong>
+            <p><a href="mailto:info@splendourmontessorischool.com">info@splendourmontessorischool.com</a></p>
+          </div>
+        </li>
+      </ul>
+      <div class="map-placeholder">
+        <p>&#128205; Map integration available after confirming the exact school location. Contact us for directions.</p>
+      </div>
+    </div>
+
+    <div class="contact-form-wrap reveal">
+      <h3>Send us a message</h3>
+      <form id="contactForm" class="enquiry-form" novalidate>
+        <div class="form-group">
+          <label for="cName">Your name <span class="required" aria-hidden="true">*</span></label>
+          <input type="text" id="cName" name="cName" required aria-required="true" placeholder="Your full name" />
+          <span class="field-error" id="cNameError" role="alert"></span>
+        </div>
+        <div class="form-group">
+          <label for="cEmail">Email address <span class="required" aria-hidden="true">*</span></label>
+          <input type="email" id="cEmail" name="cEmail" required aria-required="true" placeholder="your@email.com" />
+          <span class="field-error" id="cEmailError" role="alert"></span>
+        </div>
+        <div class="form-group">
+          <label for="cMessage">Message <span class="required" aria-hidden="true">*</span></label>
+          <textarea id="cMessage" name="cMessage" rows="5" required aria-required="true" placeholder="How can we help you?"></textarea>
+          <span class="field-error" id="cMessageError" role="alert"></span>
+        </div>
+        <div class="form-group form-group--checkbox">
+          <label class="checkbox-label">
+            <input type="checkbox" id="cPrivacy" name="cPrivacy" required aria-required="true" />
+            <span>I consent to ANGAAZA storing my information to respond to this message. <span class="required" aria-hidden="true">*</span></span>
+          </label>
+          <span class="field-error" id="cPrivacyError" role="alert"></span>
+        </div>
+        <button type="submit" class="button button-primary form-submit" id="contactSubmit">
+          <span class="btn-text">Send message <span>&#8594;</span></span>
+          <span class="btn-loading" hidden aria-hidden="true">Sending&#8230;</span>
+        </button>
+        <div class="form-status" id="contactFormStatus" role="alert" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ══════════════════════════════════════
+     FOOTER
+══════════════════════════════════════ -->
+<footer class="site-footer">
+  <div class="footer-top section-shell">
+    <div class="footer-brand">
+      <div class="brand">
         <span class="brand-mark">A</span>
         <span><strong>ANGAAZA</strong><small>International Montessori</small></span>
-      </a>
-      <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
-      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
-        <a href="#about">About us</a>
-        <a href="#commitment">Our approach</a>
-        <a href="#values">Our values</a>
-        <a class="nav-cta" href="#contact">Admissions <span>↗</span></a>
-      </nav>
-    </header>
+      </div>
+      <!-- MOTTO confirmed from school proposal -->
+      <p class="footer-motto">Elevate. Ignite. Excel.</p>
+      <p class="footer-desc">A Montessori-based early childhood learning institution committed to nurturing independent, confident and lifelong learners in Rugando, Kigali, Rwanda.</p>
+    </div>
+    <div class="footer-col">
+      <h4>About</h4>
+      <ul>
+        <li><a href="#about">Who We Are</a></li>
+        <li><a href="#mission">Mission &amp; Vision</a></li>
+        <li><a href="#story">Our Story</a></li>
+        <li><a href="#values">Our Values</a></li>
+        <li><a href="#numbers">School in Numbers</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Academics</h4>
+      <ul>
+        <li><a href="#academics">Our Programmes</a></li>
+        <li><a href="#inclusive">Inclusive Education</a></li>
+        <li><a href="#school-day">A Day at Our School</a></li>
+        <li><a href="#why-us">Why Choose Us</a></li>
+        <li><a href="#parents">Parent Engagement</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Admissions</h4>
+      <ul>
+        <li><a href="#admissions">Enquire Now</a></li>
+        <li><a href="#contact-section">Book a Visit</a></li>
+        <li><a href="#faq">FAQs</a></li>
+        <li><a href="#future">Our Future</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="tel:+250796519168">+250 796 519 168</a></li>
+        <li><a href="mailto:info@splendourmontessorischool.com">info@splendourmontessorischool.com</a></li>
+        <li>KG 22 6 Avenue, Rugando,<br />Kigali, Rwanda</li>
+      </ul>
+      <!-- Social media links: add only when official school accounts are confirmed -->
+    </div>
+  </div>
+  <div class="footer-bottom section-shell">
+    <p>&copy; 2025 ANGAAZA International Montessori Learning Centre. All rights reserved.</p>
+    <p><a href="#top">Privacy Policy</a> &nbsp;·&nbsp; <a href="#top">Back to top &#8593;</a></p>
+  </div>
+</footer>
 
-    <main id="top">
-      <section class="hero section-shell">
-        <div class="hero-copy">
-          <p class="eyebrow"><span></span> Kigali, Rwanda · Ages 15 months–15 years</p>
-          <h1>Where every child <em>shines</em> and flourishes.</h1>
-          <p class="lead">Welcome to ANGAAZA International Montessori Learning Centre, where every child is valued, every ability is celebrated and every learning journey matters.</p>
-          <div class="button-row">
-            <a class="button button-primary" href="#about">Discover ANGAAZA <span>↗</span></a>
-            <a class="text-link" href="#commitment">Explore our approach <span>→</span></a>
-          </div>
-          <div class="hero-note">
-            <div class="avatar-stack" aria-hidden="true"><span>☀</span><span>✦</span><span>●</span></div>
-            <p><strong>A place to belong.</strong><br />Nurturing independence, confidence and a lifelong love of learning.</p>
-          </div>
-        </div>
-        <div class="hero-visual">
-          <div class="image-frame">
-            <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=1100&q=85" alt="Child smiling outdoors in warm natural light" />
-          </div>
-          <div class="sun-badge"><span>✳</span><strong>Every ability<br />is celebrated</strong></div>
-          <div class="visual-caption">Curious minds.<br /><strong>Kind hearts.</strong></div>
-        </div>
-      </section>
+<!-- Back to top -->
+<button class="back-to-top" id="backToTop" aria-label="Back to top">&#8593;</button>
 
-      <section id="about" class="about section-shell">
-        <div class="section-intro">
-          <p class="eyebrow"><span></span> Who we are</p>
-          <h2>Education that celebrates <em>every child.</em></h2>
-        </div>
-        <div class="about-copy">
-          <p class="large-copy">ANGAAZA is a nurturing, stimulating and inclusive learning community where children are free to discover their strengths and achieve their potential.</p>
-          <p>Our carefully prepared environments, hands-on experiences and individualised support bring Montessori principles to life. We meet each learner where they are and help them grow at their own pace.</p>
-          <a class="text-link" href="#story">Read our story <span>→</span></a>
-        </div>
-      </section>
-
-      <section id="commitment" class="commitment">
-        <div class="section-shell">
-          <div class="section-heading">
-            <div>
-              <p class="eyebrow eyebrow-light"><span></span> Our educational commitment</p>
-              <h2>Room to explore.<br /><em>Space to become.</em></h2>
-            </div>
-            <p>We combine Montessori principles with inclusive education so every learner feels welcomed, supported and empowered to succeed.</p>
-          </div>
-          <div class="commitment-grid">
-            <article><span class="icon">◌</span><h3>Montessori education</h3><p>Learning through exploration, discovery and hands-on experiences.</p></article>
-            <article><span class="icon">◒</span><h3>Inclusive learning</h3><p>Recognising and supporting different abilities and learning needs.</p></article>
-            <article><span class="icon">✦</span><h3>Holistic development</h3><p>Nurturing intellectual, social, emotional and physical growth.</p></article>
-            <article><span class="icon">♡</span><h3>Individualised support</h3><p>Helping every child progress according to their unique needs.</p></article>
-          </div>
-        </div>
-      </section>
-
-      <section id="story" class="story section-shell">
-        <div class="story-image"><img src="https://images.unsplash.com/photo-1560785496-3c9d27877182?auto=format&fit=crop&w=900&q=85" alt="Children learning together around a table" /></div>
-        <div class="story-copy">
-          <p class="eyebrow"><span></span> Our story</p>
-          <h2>A vision born from a belief in <em>every child.</em></h2>
-          <p>ANGAAZA was founded on a simple but powerful belief: every child deserves the opportunity to learn, grow and flourish. Our journey is inspired by the desire to create an environment where individuality is respected, differences are embraced and learning is accessible to all.</p>
-          <p>We aspire to raise a generation of confident, compassionate, creative and responsible individuals who positively transform their communities and the world.</p>
-          <div class="signature">With warmth,<br /><strong>The ANGAAZA family</strong></div>
-        </div>
-      </section>
-
-      <section id="values" class="values section-shell">
-        <div class="values-heading"><p class="eyebrow"><span></span> What guides us</p><h2>Our values are<br /><em>lived every day.</em></h2></div>
-        <div class="values-list">
-          <div><b>01</b><h3>Respect</h3><p>We honour every child’s individuality, dignity and potential.</p></div>
-          <div><b>02</b><h3>Inclusion</h3><p>We embrace diversity and ensure every child feels valued.</p></div>
-          <div><b>03</b><h3>Independence</h3><p>We empower children to explore, choose and take responsibility.</p></div>
-          <div><b>04</b><h3>Compassion</h3><p>We nurture kindness, empathy, patience and understanding.</p></div>
-        </div>
-      </section>
-
-      <section id="contact" class="cta section-shell">
-        <div><p class="eyebrow"><span></span> Begin the journey</p><h2>Every child deserves<br /><em>a place to shine.</em></h2></div>
-        <div class="cta-action"><p>Discover a learning environment where children are encouraged to explore, grow and reach their full potential.</p><a class="button button-primary" href="mailto:hello@angaaza.org">Enquire about admissions <span>↗</span></a></div>
-      </section>
-    </main>
-
-    <footer><div class="section-shell footer-inner"><div class="brand"><span class="brand-mark">A</span><span><strong>ANGAAZA</strong><small>International Montessori</small></span></div><p>Inclusive education · Kigali, Rwanda</p><p>© 2026 ANGAAZA Learning Centre</p></div></footer>
-    <script src="script.js"></script>
-  </body>
+<script src="script.js"></script>
+</body>
 </html>
