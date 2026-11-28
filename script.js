@@ -223,32 +223,45 @@ function validateForm(formEl) {
   return valid;
 }
 
-function handleFormSubmit(formId, submitId, statusId) {
+function handleFormSubmit(formId, submitId, statusId, endpoint) {
   const form   = document.getElementById(formId);
   const submit = document.getElementById(submitId);
   const status = document.getElementById(statusId);
   if (!form) return;
 
-  form.addEventListener('submit', e => {
+  form.addEventListener('submit', async e => {
     e.preventDefault();
     if (!validateForm(form)) return;
 
-    // Show loading state
-    submit.querySelector('.btn-text').hidden  = true;
+    submit.querySelector('.btn-text').hidden   = true;
     submit.querySelector('.btn-loading').hidden = false;
     submit.disabled = true;
 
-    // Backend integration required — show informational message
-    setTimeout(() => {
-      submit.querySelector('.btn-text').hidden  = false;
+    try {
+      const res = await fetch(endpoint, {
+        method:  'POST',
+        headers: { 'Accept': 'application/json' },
+        body:    new FormData(form)
+      });
+
+      if (res.ok) {
+        status.className   = 'form-status success';
+        status.textContent = 'Thank you! Your message has been sent. We will be in touch shortly.';
+        form.reset();
+      } else {
+        const data = await res.json();
+        throw new Error(data?.errors?.map(err => err.message).join(', ') || 'Submission failed.');
+      }
+    } catch (err) {
+      status.className   = 'form-status error';
+      status.textContent = err.message || 'Something went wrong. Please try again or contact us directly.';
+    } finally {
+      submit.querySelector('.btn-text').hidden   = false;
       submit.querySelector('.btn-loading').hidden = true;
       submit.disabled = false;
-      status.className = 'form-status error';
-      status.textContent = 'Backend integration is required to process this form. Please contact us directly at info@splendourmontessorischool.com or call +250 796 519 168.';
-    }, 800);
+    }
   });
 
-  // Clear errors on input
   form.querySelectorAll('input, select, textarea').forEach(field => {
     field.addEventListener('input', () => {
       field.classList.remove('error');
@@ -258,8 +271,8 @@ function handleFormSubmit(formId, submitId, statusId) {
   });
 }
 
-handleFormSubmit('admissionsForm', 'admissionsSubmit', 'formStatus');
-handleFormSubmit('contactForm',    'contactSubmit',    'contactFormStatus');
+handleFormSubmit('admissionsForm', 'admissionsSubmit', 'formStatus',          'https://formspree.io/f/xyewajyo');
+handleFormSubmit('contactForm',    'contactSubmit',    'contactFormStatus',   'https://formspree.io/f/xeagwkqw');
 
 /* ════════════════════════════════════════
    Back to Top
